@@ -115,7 +115,7 @@ docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-search/search-net
 
 > "Index the contracts folder, then tell me which contracts mention a termination penalty and quote the clause."
 
-[MCP documentation](https://docs.groupdocs.com/search/mcp/) | [Docker](https://github.com/orgs/groupdocs-search/packages/container/package/search-net-mcp)
+[Product page](https://products.groupdocs.com/search/mcp/) | [MCP documentation](https://docs.groupdocs.com/search/mcp/) | [Docker](https://github.com/orgs/groupdocs-search/packages/container/package/search-net-mcp) | [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ## Business Use-Cases
 - Enterprise content search across mixed formats, with OCR for scanned documents and images.
